@@ -16,3 +16,10 @@ Current research directions include:
 - low-dimensional moiré materials;
 - light–matter interaction phenomena;
 - numerical many-body methods, including exact diagonalization, variational wavefunctions, and neural-network quantum states.
+
+## Latest preprint
+
+**[Quantum Oscillations across Hole Crystallization in Rhombohedral Graphene](https://arxiv.org/abs/2610.27134)**
+Daniele Guerci and Enrico Rossi · arXiv:2610.27134 (2026)
+
+We show how hole crystallization in rhombohedral graphene can explain the abrupt increase and additional frequencies observed in quantum oscillations as carrier density is tuned toward superconductivity.
