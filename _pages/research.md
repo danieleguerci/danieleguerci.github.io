@@ -17,9 +17,16 @@ Current research directions include:
 - light–matter interaction phenomena;
 - numerical many-body methods, including exact diagonalization, variational wavefunctions, and neural-network quantum states.
 
-## Latest preprint
+## Recent preprints
 
-**[Quantum Oscillations across Hole Crystallization in Rhombohedral Graphene](https://arxiv.org/abs/2610.27134)**
+### [Gutzwiller Quantum-Classical Embedding for Dynamics Simulations of Correlated Electron Systems](https://arxiv.org/abs/2611.24592)
+
+Joshua Aftergood, Daniele Guerci, Jacob Brunton, Feng Zhang, Thomas Iadecola, Peter P. Orth, Cai-Zhuang Wang, Nicola Lanatà, and Yong-Xin Yao · arXiv:2611.24592 (2026)
+
+This preprint introduces a time-dependent Gutzwiller quantum-classical embedding framework that couples classical lattice dynamics with quantum simulations of interacting local embeddings, demonstrated for interaction quenches in the Hubbard model.
+
+### [Quantum Oscillations across Hole Crystallization in Rhombohedral Graphene](https://arxiv.org/abs/2610.27134)
+
 Daniele Guerci and Enrico Rossi · arXiv:2610.27134 (2026)
 
 We show how hole crystallization in rhombohedral graphene can explain the abrupt increase and additional frequencies observed in quantum oscillations as carrier density is tuned toward superconductivity.
