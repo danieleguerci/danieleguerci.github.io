@@ -10,7 +10,7 @@ I am looking for motivated students and postdoctoral researchers interested in t
 
 Research in the group will broadly focus on strongly correlated and topological quantum matter.
 
-I have also been awarded a 2026 ERC Starting Grant for **STORM — Superconductivity in Time-reversal broken ORbital Magnetic matter**, hosted at the University of Pisa. The project explores how orbital magnetic crystals coexist with fractional phases and promote superconductivity in regimes where it is not typically expected.
+I have also been awarded a 2026 ERC Starting Grant for **STORM — Superconductivity in Time-reversal broken ORbital Magnetic matter**, hosted at the University of Pisa. The project explores how orbital magnetic crystals can coexist with fractional phases and promote superconductivity in regimes where it is not usually expected.
 
 Projects may combine analytical and numerical approaches, including neural-network quantum states and other modern computational methods.
 
