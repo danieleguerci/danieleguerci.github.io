@@ -6,9 +6,11 @@ author_profile: true
 
 I am looking for motivated students and postdoctoral researchers interested in theoretical condensed matter physics, quantum materials, and computational many-body physics.
 
+**Current opening:** A Postdoctoral Research Associate position in condensed matter theory is listed at William & Mary. See the [official William & Mary job posting](https://williammary.wd12.myworkdayjobs.com/en-US/WM/job/Postdoctoral-Research-Associate-of-Physics--Condensed-Matter-Theory-_JR101950).
+
 Research in the group will broadly focus on strongly correlated and topological quantum matter.
 
-This research program is supported by my 2026 ERC Starting Grant, **STORM — Superconductivity in Time-reversal broken ORbital Magnetic matter**, at the University of Pisa. The project investigates how orbital magnetism and topological phases can give rise to new forms of superconductivity.
+I have also been awarded a 2026 ERC Starting Grant for **STORM — Superconductivity in Time-reversal broken ORbital Magnetic matter**, hosted at the University of Pisa. The project investigates how orbital magnetism and topological phases can give rise to new forms of superconductivity.
 
 Projects may combine analytical and numerical approaches, including neural-network quantum states and other modern computational methods.
 
