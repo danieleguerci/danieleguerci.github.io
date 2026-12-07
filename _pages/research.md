@@ -19,11 +19,11 @@ Current research directions include:
 
 ## Recent preprints
 
-### [Gutzwiller Quantum-Classical Embedding for Dynamics Simulations of Correlated Electron Systems](https://arxiv.org/abs/2611.24592)
+### [Higher-Winding Fractionalization](https://arxiv.org/abs/2609.00139)
 
-Joshua Aftergood, Daniele Guerci, Jacob Brunton, Feng Zhang, Thomas Iadecola, Peter P. Orth, Cai-Zhuang Wang, Nicola Lanatà, and Yong-Xin Yao · arXiv:2611.24592 (2026)
+Kishore Iyer, Christophe Mora, and Daniele Guerci · arXiv:2609.00139 (2026)
 
-This preprint introduces a time-dependent Gutzwiller quantum-classical embedding framework that couples classical lattice dynamics with quantum simulations of interacting local embeddings, demonstrated for interaction quenches in the Hubbard model.
+We show how higher-winding skyrmion textures enable fractionalized quantum anomalous Hall states at integer filling, and how inhomogeneity of the emergent magnetic field drives a Berezinskii–Kosterlitz–Thouless transition to a dielectric crystal.
 
 ### [Quantum Oscillations across Hole Crystallization in Rhombohedral Graphene](https://arxiv.org/abs/2610.27134)
 
