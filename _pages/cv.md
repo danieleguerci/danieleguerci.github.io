@@ -21,4 +21,7 @@ Williamsburg, USA — August 2026
 
 STORM explores superconductivity where it is least expected: in magnetic quantum matter with broken time-reversal symmetry. By uncovering connections to orbital magnetic crystals and fractionalized phases, the project aims to reveal how superconductivity can emerge, thrive, and acquire exotic topological properties.
 
+- NSF ACCESS computational allocation, **Discovering Topological Superconductivity With Neural Networks**.
+- Rita Levi Montalcini Programme, Italian Ministry of University and Research (MUR).
+
 [Download my full CV](/files/Daniele_Guerci_CV.pdf)
